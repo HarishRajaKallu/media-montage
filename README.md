@@ -62,3 +62,7 @@ DONE | ./montage.mp4 | 24.3s | 120 BPM | 12 clips
 - Needs at least 2 media files.
 - Video clips are trimmed to their slot length and their original audio is removed.
 - The video length follows the number of clips; the song is trimmed to match.
+
+## License
+
+[MIT](LICENSE)
